@@ -3,8 +3,9 @@ import axios from 'axios';
 import { getUserFromLocalStorage } from './Login';
 import { get_server_timestamp } from './utils';
 
+
 export const instance = axios.create({
-	baseURL: "http://localhost:5000/"
+	baseURL: import.meta.env.VITE_BE_URL
 });
 
 export function setAccessToken(token) {
